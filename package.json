@@ -11,7 +11,9 @@
     "preview": "astro preview",
     "astro": "astro",
     "prepare": "husky",
-    "format": "prettier --write --ignore-unknown ."
+    "format": "prettier --write --ignore-unknown .",
+    "docker:build": "docker build -t rg.fr-par.scw.cloud/images-fp1/michel.rouly.net:latest .",
+    "docker:push": "docker push rg.fr-par.scw.cloud/images-fp1/michel.rouly.net:latest"
   },
   "dependencies": {
     "astro": "^7"

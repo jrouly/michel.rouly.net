@@ -12,5 +12,6 @@ npm run dev     # Dev server.
 ## docker build
 
 ```shell
-docker build -t <tag> .
+npm run docker:build # Build local Docker image.
+npm run docker:push  # Publish Docker image to remote registry.
 ```

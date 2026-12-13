@@ -1,6 +1,2 @@
-env
-.runonce
-*.pyc
-*.log
-*.pid
 .idea
+node_modules

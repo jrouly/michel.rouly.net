@@ -11,7 +11,9 @@
     "preview": "astro preview",
     "astro": "astro",
     "prepare": "husky",
-    "format": "prettier --write --ignore-unknown .",
+    "format": "npm run format:prettier && npm run format:eslint",
+    "format:prettier": "npx prettier --write --ignore-unknown .",
+    "format:eslint": "npx eslint",
     "docker:build": "docker build -t rg.fr-par.scw.cloud/images-fp1/michel.rouly.net:latest .",
     "docker:push": "docker push rg.fr-par.scw.cloud/images-fp1/michel.rouly.net:latest"
   },
@@ -19,12 +21,16 @@
     "astro": "^7"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.12",
+    "@astrojs/check": "^0.9",
+    "@eslint/js": "^10",
     "@types/node": "^26",
     "eslint": "^10",
+    "globals": "^17",
     "husky": "^9",
+    "jiti": "^2",
     "prettier": "^3",
     "ts-node": "^10",
-    "typescript": "^6"
+    "typescript": "^6",
+    "typescript-eslint": "^8"
   }
 }

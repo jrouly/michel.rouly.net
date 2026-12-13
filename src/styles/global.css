@@ -1,6 +1,14 @@
 /* @import "fonts.css"; */
 @import url(https://fonts.googleapis.com/css?family=Open+Sans:400italic,700italic,400,700);
 
+/* Variables. */
+
+:root {
+  --black: #000000;
+  --light-gray: #626262;
+  --dark-gray: #343a40;
+}
+
 /* Generic elements. */
 
 body {
@@ -22,6 +30,18 @@ a:hover {
   color: #a94d3f;
 }
 
+a[href^="//"]::after {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-left: 4px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z'/%3E%3Cpath fill-rule='evenodd' d='M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z'/%3E%3C/svg%3E");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
 p {
   text-align: justify;
 }
@@ -35,17 +55,11 @@ p {
 }
 
 #container #maincontent h1 {
-  font-size: 2em;
-  margin-bottom: 0px;
-}
-
-#container #maincontent h2 {
   font-size: 1.3em;
 }
 
-#container #maincontent h3 {
+#container #maincontent h2 {
   font-size: 1.1em;
-  margin-left: 1em;
 }
 
 #container #maincontent p .embedded-title {
@@ -58,8 +72,20 @@ p {
   content: "/";
 }
 
-#container #maincontent ul li {
-  list-style: circle;
+/* Horizontal link list. */
+
+#container #maincontent ul.horizontal-list {
+  margin-left: 0;
+  padding-left: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+#container #maincontent ul.horizontal-list li {
+  display: inline-block;
+  padding: 3px 5px 3px 5px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
 }
 
 /* Banner / heading. */
@@ -72,6 +98,7 @@ p {
 
 #container #banner h1 {
   margin-bottom: 0;
+  font-size: 2em;
 }
 
 #container #banner #profile {
@@ -100,7 +127,7 @@ p {
   font-weight: normal;
 }
 
-#container #banner #pagetitle:before {
+#container #banner #pagetitle::before {
   font-weight: bold;
   content: " / ";
 }
@@ -125,7 +152,7 @@ p {
 }
 
 #nav li.separator {
-  color: #626262;
+  color: var(--light-gray);
   font-weight: bold;
   padding-top: 15px;
   padding-bottom: 5px;
@@ -151,10 +178,10 @@ p {
     margin-right: 20px;
   }
   #nav li {
-    display: block;
+    display: inline-block;
   }
   #nav li a {
-    display: block;
+    display: inline-block;
     padding: 5px 0px 5px 10px;
   }
   #maincontent {

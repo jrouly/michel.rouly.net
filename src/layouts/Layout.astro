@@ -1,0 +1,37 @@
+---
+import "@styles/global.css";
+import Banner from "@components/Banner.astro";
+import Navigation from "@components/Navigation.astro";
+
+interface Props {
+  pageTitle: string;
+}
+
+const { pageTitle } = Astro.props;
+---
+<!doctype html>
+<html lang="en-US">
+
+<head>
+  <title>Michel Rouly</title>
+
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+
+  <meta charset="UTF-8">
+  <meta name="robots" content="all">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="keywords" content="Michel Rouly, Jean, Michel, Rouly">
+  <meta name="description" content="Michel Rouly's personal website.">
+  <meta name="author" content="Michel Rouly">
+</head>
+
+<body>
+  <div id="container">
+    <Banner pageTitle={pageTitle} />
+    <Navigation pageTitle={pageTitle} />
+    <div id="maincontent"><slot /></div>
+  </div>
+</body>
+</html>

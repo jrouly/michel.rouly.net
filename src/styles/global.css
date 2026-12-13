@@ -100,6 +100,11 @@ p {
   font-weight: normal;
 }
 
+#container #banner #pagetitle:before {
+  font-weight: bold;
+  content: " / ";
+}
+
 /* Navigation and content columns */
 
 #nav {

@@ -1,0 +1,14 @@
+---
+interface Props {
+    pageTitle: string;
+}
+
+const { pageTitle } = Astro.props;
+---
+<div id="banner">
+  <h1>
+    <a href="/"><img src="images/jrouly2.png" id="profile" alt="jrouly2" /></a>
+    <a href="/" id="name">michel rouly</a>
+    <span id="pagetitle">{pageTitle}</span>
+  </h1>
+</div>

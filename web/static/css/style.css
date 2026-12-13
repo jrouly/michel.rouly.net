@@ -4,20 +4,22 @@
 /* Generic elements. */
 
 body {
-  background-color: #FFFFFF;
-  font-size: .8em;
+  background-color: #ffffff;
+  font-size: 0.8em;
   padding: 0px;
   margin: 0px;
   font-family: "Open Sans", sans-serif;
 }
 
-a, a:visited, a:active {
+a,
+a:visited,
+a:active {
   text-decoration: none;
-  color: #3F78A9;
+  color: #3f78a9;
 }
 
 a:hover {
-  color: #A94D3F;
+  color: #a94d3f;
 }
 
 p {
@@ -83,11 +85,15 @@ p {
 }
 
 @media (min-width: 500px) {
-  #banner #profile { display: inline; }
+  #banner #profile {
+    display: inline;
+  }
 }
 
 @media (max-width: 500px) {
-  #banner #profile { display: none; }
+  #banner #profile {
+    display: none;
+  }
 }
 
 #container #banner #pagetitle {
@@ -105,7 +111,8 @@ p {
   padding: 0px;
 }
 
-#nav li { }
+#nav li {
+}
 
 #nav li a {
   width: 100%;
@@ -134,16 +141,38 @@ p {
 }
 
 @media (min-width: 500px) {
-  #nav { width: 100px; margin-right: 20px; }
-  #nav li { display: block; }
-  #nav li a { display: block; padding: 5px 0px 5px 10px; }
-  #maincontent { overflow: hidden; }
+  #nav {
+    width: 100px;
+    margin-right: 20px;
+  }
+  #nav li {
+    display: block;
+  }
+  #nav li a {
+    display: block;
+    padding: 5px 0px 5px 10px;
+  }
+  #maincontent {
+    overflow: hidden;
+  }
 }
 
 @media (max-width: 500px) {
-  #nav { width: 100%; text-align: center; }
-  #nav li { display: inline; }
-  #nav li a { display: inline; padding: 7px; }
-  #nav li.separator { display: none; }
-  #maincontent { overflow: visible; }
+  #nav {
+    width: 100%;
+    text-align: center;
+  }
+  #nav li {
+    display: inline;
+  }
+  #nav li a {
+    display: inline;
+    padding: 7px;
+  }
+  #nav li.separator {
+    display: none;
+  }
+  #maincontent {
+    overflow: visible;
+  }
 }

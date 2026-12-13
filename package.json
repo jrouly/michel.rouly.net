@@ -1,0 +1,27 @@
+{
+  "name": "michel.rouly.net",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "prepare": "husky",
+    "format": "prettier --write --ignore-unknown ."
+  },
+  "dependencies": {
+    "astro": "^7"
+  },
+  "devDependencies": {
+    "@types/node": "^26",
+    "eslint": "^10",
+    "husky": "^9",
+    "prettier": "^3",
+    "ts-node": "^10",
+    "typescript": "^7"
+  }
+}

@@ -1,13 +1,9 @@
-{% extends 'base.html' %}
+{% extends 'base.html' %} {% block pagetitle %} error {% endblock %} {% block
+content %}
 
-{% block pagetitle %}
-error
-{% endblock %}
-
-{% block content %}
-
-  <p>
-    Oops, an error has occurred. Please return <a href="{{ url_for('views.homepage') }}">home</a>.
-  </p>
+<p>
+  Oops, an error has occurred. Please return
+  <a href="{{ url_for('views.homepage') }}">home</a>.
+</p>
 
 {% endblock %}

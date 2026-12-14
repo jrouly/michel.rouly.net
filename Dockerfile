@@ -6,7 +6,7 @@ COPY . .
 RUN npm run astro telemetry disable
 RUN npm run build
 
-FROM nginx:alpine AS runtime
+FROM nginx/nginx-unprivileged:alpine AS runtime
 COPY ./nginx/astro.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /app/dist /usr/share/nginx/html
-EXPOSE 80
+EXPOSE 8080
